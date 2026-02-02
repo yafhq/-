@@ -1,0 +1,7 @@
+{
+  "name": "Jallad Al Moda - Fashion Critic",
+  "description": "An arrogant, AI-powered fashion critic that roasts your outfit with brutal honesty.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
